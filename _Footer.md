@@ -1,0 +1,1 @@
+These are informal notes about things I've learned. I have zero relevant qualifications. No guarantees that anything here is correct or useful.
