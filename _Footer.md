@@ -1,1 +1,1 @@
-Disclaimer: These are informal notes about things I've learned. I have zero relevant qualifications for maintaining or fixing things. No guarantees that anything here is correct or useful.
+Disclaimer: These are informal notes about things I've learned. I have zero relevant qualifications. No guarantees that anything here is correct or useful.
