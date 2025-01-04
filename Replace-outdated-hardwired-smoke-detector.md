@@ -4,15 +4,15 @@
 | Date started | 2024-12 |
 | Date finished | 2024-12 |
 | Status | Complete |
-| Summary of outcome | Improved as much as feasible. Still not great. |
+| Summary of outcome | Improved. Still needs work. |
 
 ## Background
 
-House built in the early 1900s had a bedroom with a hardwired Firex 120-538B smoke detector from the 1990s. Ceilings in other rooms showed signs of old hardwired smoke detector harnesses that had been covered, painted over, and replaced with battery-powered smoke detectors.
+House built in the early 1900s had a bedroom with a hardwired Firex 120-538B smoke detector from the 1990s. Ceilings in other rooms showed signs of harnesses for hardwired smoke detectors that had been covered, painted over, and replaced with battery-powered smoke detectors.
 
 ## Problem
 
-The best approach would be to hire an electrician to install a full set of new hardwired, interconnected smoke detectors. [Relevant state law](https://app.leg.wa.gov/wac/default.aspx?cite=51-51-0314) only seems to [require hardwired, interconnected smoke detectors in homes built or renovated after 1980](https://nonprofithomeinspections.org/washington-state-smoke-alarm-requirements/). Checked the city's permit records available online, and couldn't find any qualifying remodels since 1980. So fixing this properly seemed to be a recommendation rather than a requirement.
+The best approach would be to uncover and upgrade all of the harnesses so that we could install a full set of new hardwired, interconnected smoke detectors. This ideally should be done by an electrician. [Relevant state law](https://app.leg.wa.gov/wac/default.aspx?cite=51-51-0314) only seems to [require hardwired, interconnected smoke detectors in homes built or renovated after 1980](https://nonprofithomeinspections.org/washington-state-smoke-alarm-requirements/). Checked the city's permit records available online, and couldn't find any qualifying remodels since 1980. So fixing this properly seemed to be a recommendation rather than a requirement.
 
 Scope for the time being was limited to replacing the outdated Firex smoke detector. 
 
@@ -32,4 +32,4 @@ The relevant bedroom has a new, working battery-powered smoke detector.
 
 ## Next steps
 
-House should still get upgraded to a new set of hardwired, interconnected smoke detectors at some point.
+House should still get upgraded to a new set of hardwired, interconnected smoke detectors.
