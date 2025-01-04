@@ -14,7 +14,7 @@ One bedroom in a household had a hardwired Firex 120-538B smoke detector from th
 
 The whole house should be upgraded to a new set of modern hardwired, interconnected smoke detectors, which would need an electrician. [Relevant state law](https://app.leg.wa.gov/wac/default.aspx?cite=51-51-0314) only seems to [require hardwired, interconnected smoke detectors in homes built or renovated after 1980](https://nonprofithomeinspections.org/washington-state-smoke-alarm-requirements/). Checked the city's permit records available online, and couldn't find any qualifying remodels since 1980. So fixing this properly seemed to be a best practice rather than a requirement in this case.
 
-Scope of problem was limited to replacing the badly outdated Firex smoke detector. 
+Scope for the time being was limited to replacing the badly outdated Firex smoke detector. 
 
 ## Approach
 
