@@ -12,7 +12,7 @@ Household subscribes to CenturyLink broadband (40 Mbps). Fiber comes out of a wa
 
 ## Problem
 
-The C1100Z wifi network didn't reach the whole house, and it only provided 2.4 GHz. We did not want to pay CenturyLink's inflated price for a new "modem". We already had a somewhat newer device on hand, a TP-Link AC1750 (router and wifi access point), and we wanted to use that for wifi because it should provide stronger signal and better support for multiple devices being online at the same time. It also offers both 2.4 and 5 GHz.
+The C1100Z wifi network didn't reach the whole house, and it only provided 2.4 GHz. We did not want to pay CenturyLink's inflated price for a new "modem". We already had a somewhat newer device on hand, a TP-Link AC1750 router and wifi access point, and we wanted to use that for wifi because it should provide stronger signal and better support for multiple devices being online at the same time. It also offers both 2.4 and 5 GHz.
 
 I did not have an adapter to plug an Ethernet cable into the available laptops, so I needed to arrange this over wifi.
 
