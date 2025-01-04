@@ -26,8 +26,8 @@ Some of them were wired wrong, including problems with hot/neutral reverse and o
 
 In this case, the next step was to contact the responsible party with a list of problems and ask them to fix everything. It worked.
 
-Other things to check in old homes and any homes that have been poorly maintained:
+Other things to check, especially in old homes and any homes that have been poorly maintained:
 
-* Are all outlets near water sources (such as kitchen and bathroom sinks, tubs, showers, etc.) labeled as [GFCI outlets](https://safeelectricity.org/ground-fault-circuit-interrupters-gfcis/)? [This inspector training guide](https://nspire.us-hc.com/1/en/topic/gfci-and-afci-protection) says outlets within six feet of water sources should be GFCI. Check them with the socket tester.
+* Are all outlets near water sources (such as kitchen and bathroom sinks, tubs, showers, etc.) [GFCI outlets](https://safeelectricity.org/ground-fault-circuit-interrupters-gfcis/)? [This inspector training guide](https://nspire.us-hc.com/1/en/topic/gfci-and-afci-protection) says outlets within six feet of water sources should be GFCI. Check them with the socket tester.
 * Are any outlets loose (they don't hold a plug well) or show signs of melting or other damage? They should be replaced.
 * Are any cover plates damaged? They should be replaced. This is cheap and easy.
