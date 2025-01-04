@@ -25,6 +25,7 @@ We chose the IKEA VIDGA track system. Purchased:
 * [SY iron-on hemming tape](https://www.ikea.com/us/en/p/sy-iron-on-hemming-tape-50078746/) ($3) - Skip this if you don't need to hem the curtains or if you prefer to hem them with a sewing machine. Sewing is better, but the iron-on method is easy.
 
 Steps for each pair of curtains:
+1. Watch a couple of YouTube videos about how to install VIDGA curtains
 1. Measure and cut track
 1. Mark spots for screws (they just need to be in parallel with each other)
 1. Drill pilot hole for screws; no anchor is needed when drilling into wood
