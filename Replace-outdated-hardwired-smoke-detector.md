@@ -8,26 +8,28 @@
 
 ## Background
 
-One bedroom in a household had a hardwired Firex 120-538B smoke detector from the 1990s. Ceilings in other rooms showed signs of hardwired smoke detector ports that had been covered, painted over, and replaced with battery-powered smoke detectors.
+House built in the early 1900s had a bedroom with a hardwired Firex 120-538B smoke detector from the 1990s. Ceilings in other rooms showed signs of old hardwired smoke detector harnesses that had been covered, painted over, and replaced with battery-powered smoke detectors.
 
 ## Problem
 
-The whole house should be upgraded to a new set of modern hardwired, interconnected smoke detectors, which would need an electrician. [Relevant state law](https://app.leg.wa.gov/wac/default.aspx?cite=51-51-0314) only seems to [require hardwired, interconnected smoke detectors in homes built or renovated after 1980](https://nonprofithomeinspections.org/washington-state-smoke-alarm-requirements/). Checked the city's permit records available online, and couldn't find any qualifying remodels since 1980. So fixing this properly seemed to be a best practice rather than a requirement in this case.
+The best approach would be to hire an electrician to install a full set of new hardwired, interconnected smoke detectors. [Relevant state law](https://app.leg.wa.gov/wac/default.aspx?cite=51-51-0314) only seems to [require hardwired, interconnected smoke detectors in homes built or renovated after 1980](https://nonprofithomeinspections.org/washington-state-smoke-alarm-requirements/). Checked the city's permit records available online, and couldn't find any qualifying remodels since 1980. So fixing this properly seemed to be a recommendation rather than a requirement.
 
-Scope for the time being was limited to replacing the badly outdated Firex smoke detector. 
+Scope for the time being was limited to replacing the outdated Firex smoke detector. 
 
 ## Approach
 
-Looked into whether we could use a widely-available [Kidde hardwired smoke detector kit that includes an adapter for Firex smoke detectors](https://www.homedepot.com/p/Kidde-Firex-Hardwired-Smoke-Detector-with-Ionization-Sensor-and-Adapters-21029886/100246185), but that includes a [KA-F2 adapter](https://www.kidde.com/home-safety/en/us/products/fire-safety/safety-accessories/auxiliary-devices/ka-f/) labeled as compatible only with Firex models FADC, ADC, and AD. Doesn't look compatible with this household's setup.
+Looked into whether we could use a widely-available [Kidde hardwired smoke detector kit that includes an adapter for Firex smoke detectors](https://www.homedepot.com/p/Kidde-Firex-Hardwired-Smoke-Detector-with-Ionization-Sensor-and-Adapters-21029886/100246185), but that includes a [KA-F2 adapter](https://www.kidde.com/home-safety/en/us/products/fire-safety/safety-accessories/auxiliary-devices/ka-f/) labeled as compatible with Firex models FADC, ADC, and AD. Doesn't look compatible with this household's setup.
+
+First Alert sells a [different adapter](https://www.amazon.com/First-Alert-BRK-ADF-12-Hardwire/dp/B0039PJK40) labeled as compatible with "406 (G-6), 4518 (ADC), 4618 (FADC), 484 (PG-40), 4480 (PAD), 5700 (ADH), and 499 Firex alarms", but that doesn't look compatible with this setup either.
 
 A company sells [a replacement hardwired smoke detector kit labeled as compatible with Firex 120-538B](https://www.electricbargainstores.com/product-p/firex-repl-kit.htm). Might be a good option, but unknown seller with unknown time to deliver.
 
-Decided to replace the Firex detector with a new battery-powered smoke detector. After removing the old mounting plate, a model with a replaceable battery was too small in circumference to cover the hole properly, but a different model with a ten-year battery was wider and fit over the hole nicely.
+Decided to replace the Firex detector with a new battery-powered smoke detector. After removing the old mounting plate, a model with a replaceable battery was too small in circumference to cover the hole properly, but a different model with a ten-year battery was wider and fit over the hole nicely. Tested it after installation to make sure it worked.
 
 ## Outcome
 
-The relevant bedroom has a working battery-powered smoke detector.
+The relevant bedroom has a new, working battery-powered smoke detector.
 
 ## Next steps
 
-House should still get upgraded to a new set of modern hardwired, interconnected smoke detectors at some point.
+House should still get upgraded to a new set of hardwired, interconnected smoke detectors at some point.
