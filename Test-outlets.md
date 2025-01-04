@@ -30,4 +30,4 @@ Other things to check, especially in old homes and any homes that have been poor
 
 * Are all outlets near water sources (such as kitchen and bathroom sinks, tubs, showers, etc.) [GFCI outlets](https://safeelectricity.org/ground-fault-circuit-interrupters-gfcis/)? [This inspector training guide](https://nspire.us-hc.com/1/en/topic/gfci-and-afci-protection) says outlets within six feet of water sources should be GFCI. Check them with the socket tester.
 * Are any outlets loose (they don't hold a plug well) or show signs of melting or other damage? They should be replaced.
-* Are any cover plates damaged? They should be replaced. This is cheap and easy.
+* Are any cover plates damaged, such as missing chunks of plastic? They should be replaced. This is cheap and easy.
