@@ -1,13 +1,14 @@
 Communications
-* [[Improve wifi for household on CenturyLink]]
 * [[Find rate info for AT&T copper phone lines]]
+* [[Improve wifi for household on CenturyLink]]
+* [[Replace phone lines for fire alarm control system]]
 
 Electrical
 * [[Replace heater toggle switches with timer switches]]
 
 Fire safety
+* [[Mount fire extinguisher on wall]]
 * [[Replace outdated hardwired smoke detector]]
-* [[Replace phone lines for fire alarm control system]]
 
 Lighting
 * [[Replace bulb in bathroom light/fan/heater combo]]
@@ -25,6 +26,9 @@ Plumbing
 
 Refrigeration
 * [[Replace vintage chest freezer]]
+
+Security
+* [[Replace a commercial mortise lock]]
 
 Tech
 * [[Erase HP laptop that can't boot]]
