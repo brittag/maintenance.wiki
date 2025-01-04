@@ -1,7 +1,5 @@
-Communications
-* [[Find rate info for AT&T copper phone lines]]
-* [[Improve wifi for household on CenturyLink]]
-* [[Replace phone lines for fire alarm control system]]
+Electricity
+* [[Test outlets]]
 
 Fire safety
 * [[Mount fire extinguisher on wall]]
@@ -20,7 +18,7 @@ Pest control
 Plumbing
 * [[Clear slow bathroom sink drain]]
 * [[Detect leaks]]
-* [[Fit hair catcher to nonstandard shower drain]]
+* [[Fit hair catcher to square shower drain]]
 * [[Fix toilet that squeaks upon flushing]]
 * [[Fix dishwasher that won't drain]]
 * [[Label water shutoff valves]]
@@ -29,9 +27,20 @@ Security
 * [[Replace commercial mortise lock]]
 * [[Replace loose knob on residential mortise lock]]
 
+Structure
+* [[Learn about components of stucco walls]]
+
+Telephone
+* [[Find rate info for AT&T copper phone lines]]
+* [[Replace phone lines for fire alarm control system]]
+
+Wifi
+* [[Improve wifi for household on CenturyLink]]
+* [[Improve wifi with powerline networking]]
+
 Window treatments
 * [[Install track curtains]]
-* [[Patch broken cord for blinds]]
+* [[Patch broken cord in blinds]]
 
 Tech stuff
 * [[Erase HP laptop that can't boot]]
