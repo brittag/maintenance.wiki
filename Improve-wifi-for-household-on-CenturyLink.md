@@ -27,7 +27,7 @@ I did not have an adapter to plug an Ethernet cable into the available laptops, 
 
 ## Outcome
 
-It worked, more or less. Connection speeds mostly improved throughout the house, although I was still seeing some inconsistency before I had to go home. 
+It worked, more or less. Connection speeds mostly improved throughout the house, although I still saw some inconsistency.
 
 ## Next steps
 
