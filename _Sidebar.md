@@ -1,4 +1,4 @@
-Electricity
+Electrical
 * [[Test outlets]]
 
 Fire safety
@@ -7,6 +7,7 @@ Fire safety
 
 Heating and cooling
 * [[Improve weatherproofing for casement windows]]
+* [[Improve weatherproofing for door with nonstandard threshold]]
 * [[Learn about passive cooling]]
 * [[Replace heater toggle switches with timer switches]]
 
@@ -23,7 +24,9 @@ Plumbing
 * [[Fit hair catcher to square shower drain]]
 * [[Fix toilet that squeaks upon flushing]]
 * [[Fix dishwasher that won't drain]]
+* [[Label pipes]]
 * [[Label water shutoff valves]]
+* [[Learn about washing machine water valves]]
 
 Security
 * [[Replace commercial mortise lock]]
@@ -51,3 +54,4 @@ Tech
 Household
 * [[Clean electric kettle that was boiled dry]]
 * [[Protect white engineered stone countertop]]
+* [[Monitor indoor air quality]]
