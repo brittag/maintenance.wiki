@@ -1,4 +1,6 @@
-I grew up in buildings maintained by external entities, where you filled out a form if something wasn't working. At 17 I read [_How Buildings Learn: What Happens After They're Built_](https://en.wikipedia.org/wiki/How_Buildings_Learn) and found it fascinating. Several years ago the monkey's paw curled, and I had to start learning how to take care of buildings. This wiki has some notes - see the sidebar. I'm also including some tech maintenance stuff.
+> [_"There is a kind of love called maintenance"_](https://www.thereader.org.uk/live-stream-atlas-by-u-a-fanthorpe/)
+
+I grew up in buildings managed by external entities, where you filled out a form if something wasn't working. At 17 I read [_How Buildings Learn: What Happens After They're Built_](https://en.wikipedia.org/wiki/How_Buildings_Learn) and found it fascinating. Several years ago the monkey's paw curled, and I had to start learning how to take care of buildings. This wiki has some notes - see the sidebar.
 
 ## Interesting pictures
 
