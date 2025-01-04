@@ -1,4 +1,6 @@
-I grew up in buildings maintained by external entities, where you filled out a form if something wasn't working. At 17 I read [_How Buildings Learn: What Happens After They're Built_](https://en.wikipedia.org/wiki/How_Buildings_Learn) and found it fascinating. Several years ago the monkey's paw curled, and I had to start learning how to take care of buildings. A couple friends have helped me a lot. This wiki has some of my notes - see the sidebar.
+I grew up in buildings maintained by external entities, where you filled out a form if something wasn't working. At 17 I read [_How Buildings Learn: What Happens After They're Built_](https://en.wikipedia.org/wiki/How_Buildings_Learn) and found it fascinating. Several years ago the monkey's paw curled, and I had to start learning how to take care of buildings. A couple friends have helped me a lot. This wiki has some notes - see the sidebar. I'm also including some tech maintenance stuff.
+
+## Interesting pictures
 
 From _How Buildings Learn_:
 ![BrandDiagrams_Original-Scanned-scaled](https://github.com/user-attachments/assets/488dd6a0-4237-4363-9a7e-bf8fc5c768eb)
