@@ -1,4 +1,4 @@
-At 17 I read [_How Buildings Learn: What Happens After They're Built_](https://en.wikipedia.org/wiki/How_Buildings_Learn) and found it fascinating. The monkey's paw curled, and I started learning how to take care of buildings I occupy. I found out the answer: they learn expensively, carefully, with difficulty. This wiki has some of my notes.
+At 17 I read [_How Buildings Learn: What Happens After They're Built_](https://en.wikipedia.org/wiki/How_Buildings_Learn) and found it fascinating. The monkey's paw curled, and I started learning how to take care of buildings I occupy. This wiki has some of my notes.
 
 ![BrandDiagrams_Original-Scanned-scaled](https://github.com/user-attachments/assets/488dd6a0-4237-4363-9a7e-bf8fc5c768eb)
 
