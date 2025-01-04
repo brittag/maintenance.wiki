@@ -47,6 +47,7 @@ Wifi
 
 Window treatments
 * [[Install track curtains]]
+* [[Keep tension curtains up]]
 * [[Patch broken cord in blinds]]
 
 Tech
