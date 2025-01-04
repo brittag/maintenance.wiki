@@ -1,0 +1,35 @@
+| Aspect | Info |
+|-|-|
+| Context | Residence |
+| Date started | 2019-05 |
+| Date finished | 2019-05 |
+| Status | Complete |
+| Summary of outcome | Success |
+
+## Background
+
+According to San Francisco [Neighborhood Emergency Response Team (NERT)](https://sf-fire.org/nert) training, firefighters want people to minimize the number and amount of hazardous chemicals they keep in their homes. If firefighters are trying to put out a fire in your home, the collection of solvents and aerosols under your kitchen sink or in your garage becomes a safety problem for both you and them.
+
+## Problem
+
+When I learned about this, I lived in a household that had lots of containers of leftover chemicals: solvents, polishes, sprays, etc. Present and former housemates had stuck them under the sink or in the storage area in case they might be useful later, or because they didn't know what else to do with them.
+
+## Approach
+
+Apply a bit of KonMari method:
+
+1. Gather up all items, including from storage areas like garages, that could qualify as [household hazardous waste](https://www.epa.gov/hw/household-hazardous-waste-hhw): "can catch fire, react, or explode under certain circumstances, or that are corrosive or toxic".
+1. Put them in one place for review.
+1. Group duplicates and similar items.
+1. Household members decide what they need to keep.
+1. Put away the items to keep.
+
+For the rest of the stuff, look up your city or county instructions for disposal of household hazardous waste. Special note for people who can't drive or don't have a car: at least around here, the dropoff facilities require you to drive through in a car.
+
+## Outcome
+
+I accidentally made the San Francisco household hazardous waste facility staff unhappy by showing up on foot with a box. I took the bus there, like I do for everything! They accepted my box but asked me not to do that again.
+
+## Next steps
+
+Review your stash of chemicals periodically. Maybe every couple years, depending on how quickly your household gathers this type of stuff.
