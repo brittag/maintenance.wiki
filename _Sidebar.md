@@ -24,5 +24,6 @@ Plumbing
 Refrigeration
 * [[Replace vintage chest freezer]]
 
-Technology
+Tech
 * [[Erase HP laptop that can't boot]]
+* [[Switch from Android to iPhone]]
