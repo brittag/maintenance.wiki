@@ -8,7 +8,7 @@
 
 ## Background
 
-Building has a lot of water shutoff valves in various places.
+The relevant building has a lot of water shutoff valves in shared areas, and various people may need to find and use them.
 
 ## Problem
 
@@ -16,11 +16,11 @@ Some water shutoff valves were labeled with small metal tags embossed with crypt
 
 Other shutoff valves had locations and functions described in a document but did not have tags.
 
-This was bad if one needed to quickly find and turn off a valve.
+This was bad if a person needed to quickly find and turn off a valve.
 
 ## Approach
 
-Obtained [this type of waterproof plastic hang tag with integrated zip-ties](https://www.amazon.com/Tenshun-Waterproof-Identification-Logistics-Permanent/dp/B0BYYXCPD1?th=1), $19 for 100. (Not my idea, just documenting it because it was a good idea.) They come in orange, yellow, and other highly-visible colors. You write a clear description in permanent marker, then attach the tag to the valve handle.
+We obtained [this type of waterproof plastic hang tag with integrated zip-ties](https://www.amazon.com/Tenshun-Waterproof-Identification-Logistics-Permanent/dp/B0BYYXCPD1?th=1), $19 for 100. (Not my idea, just documenting it because it was a good idea.) They come in orange, yellow, and other highly-visible colors. You write a clear description in permanent marker, then attach the tag to the valve handle.
 
 ## Outcome
 
@@ -28,4 +28,4 @@ Labeled a bunch of valves. Much better.
 
 ## Next steps
 
-There are more valves to label.
+There are seemingly endless numbers of valves to label.
