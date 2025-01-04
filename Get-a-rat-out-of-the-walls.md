@@ -20,7 +20,7 @@ We heard the rat scratching behind a phone jack on a kitchen wall, and we decide
 
 The wildlife removal person removed the phone jack plate and inner plastic box, which exposed a hole in the wall sufficient for a rat to walk through. The person crafted a wire mesh tunnel into a live/humane trap, then covered the tunnel and trap with black plastic.
 
-A couple days later, the rat walked into the trap and was captured alive. After the pest removal person took away the rat and equipment, we reinstalled the plastic box and cover plate. If somebody wants to plug in a phone someday, they can dig out the old wires and reconnect them to the jack.
+A couple days later, the rat walked into the trap and was captured alive. After the pest removal person took away the rat and equipment, we reinstalled the plastic box and cover plate. Did not bother to connect the wires to the jack.
 
 ## Outcome
 
@@ -28,4 +28,4 @@ No more rats in the walls.
 
 ## Next steps
 
-None
+If somebody wants to plug in a phone someday, they can dig out the old wires and reconnect them.
