@@ -56,4 +56,5 @@ Tech
 Household
 * [[Clean electric kettle that was boiled dry]]
 * [[Protect white engineered stone countertop]]
+* [[Maintain safe refrigerator temperature]]
 * [[Monitor indoor air quality]]
