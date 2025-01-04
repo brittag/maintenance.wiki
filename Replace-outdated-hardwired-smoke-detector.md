@@ -8,7 +8,14 @@
 
 ## Background
 
-House built in the early 1900s had a bedroom with a hardwired Firex 120-538B smoke detector from the 1990s. Ceilings in other rooms showed signs of harnesses for hardwired smoke detectors that had been covered, painted over, and replaced with battery-powered smoke detectors.
+When you move into a home or small commercial space, add a bed to a room, or visit family members who may not have checked their home recently:
+* Check whether there are smoke alarms in all necessary places (state law should give specific requirements)
+* Take each smoke alarm off the ceiling or wall:
+  * Check date of manufacture. [Older than 10 years? Replace.](https://www.usfa.fema.gov/downloads/pdf/publications/infographic_2016_fpw_custom.pdf) Newer than 10 years? Fill out the little paper date label on the side of the smoke detector to make it easier to check next time, and add a calendar reminder in your phone for the replacement date.
+  * Check whether it's a battery-powered smoke alarm installed over a wiring harness intended for a hardwired smoke alarm. Hardwired is better and may be required.
+* Put in ear plugs and test each smoke alarm to see if it can still make noise.
+
+This house built in the early 1900s had a bedroom with a hardwired Firex 120-538B smoke detector from the 1990s. Ceilings in other rooms showed signs of harnesses for hardwired smoke detectors that had been covered, painted over, and replaced with battery-powered smoke detectors.
 
 ## Problem
 
