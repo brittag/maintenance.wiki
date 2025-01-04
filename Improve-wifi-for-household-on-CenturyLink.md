@@ -8,7 +8,7 @@
 
 ## Background
 
-Household subscribes to CenturyLink broadband (40 Mbps). Fiber comes out of a wall into a Calix ONT. The Calix ONT connects via Ethernet cable to an old CenturyLink C1100Z "modem" (router and wifi access point), which provided the household's wifi network.
+Household subscribes to CenturyLink broadband (40 Mbps). Fiber comes out of a wall into a Calix optical network terminal (ONT). The Calix ONT connects via Ethernet cable to an old CenturyLink C1100Z "modem" (router and wifi access point), which provided the household's wifi network.
 
 ## Problem
 
