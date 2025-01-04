@@ -7,6 +7,7 @@ Fire safety
 
 Heating and cooling
 * [[Improve weatherproofing for casement windows]]
+* [[Learn about passive cooling]]
 * [[Replace heater toggle switches with timer switches]]
 
 Lighting
