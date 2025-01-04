@@ -28,7 +28,7 @@ Refrigeration
 * [[Replace vintage chest freezer]]
 
 Security
-* [[Replace a commercial mortise lock]]
+* [[Replace commercial mortise lock]]
 
 Tech
 * [[Erase HP laptop that can't boot]]
