@@ -26,7 +26,8 @@ We chose the IKEA VIDGA track system. Purchased:
 
 Steps for each pair of curtains:
 1. Watch a couple of YouTube videos about how to install VIDGA curtains
-1. Cut track to size if needed
+1. Cut second track piece to size
+1. Connect the two track pieces with one of the connector widgets provided in the track packages
 1. Mark spots for screws (they just need to be in parallel with each other)
 1. Drill pilot hole for screws; no anchor is needed when drilling into wood
 1. Attach one end stopper to the track (use set screw and nut to hold it in)
