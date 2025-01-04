@@ -7,5 +7,5 @@ Electrical
 Fire safety
 * [[Replace outdated hardwired smoke detector]]
 
-Creatures
+Pest control
 * [[Get a rat out of the walls]]
