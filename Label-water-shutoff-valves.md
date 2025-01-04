@@ -12,7 +12,11 @@ Building has a lot of water shutoff valves in various places.
 
 ## Problem
 
-Some water shutoff valves were labeled with small metal tags embossed with cryptic codes. These tags were hard to find and read without getting on a ladder with a flashlight, and a person needed to cross-reference the cryptic codes with a document that explained them. Other shutoff valves had locations and functions described in a document but did not have tags.
+Some water shutoff valves were labeled with small metal tags embossed with cryptic codes. The locations and functions were explained in a separate document. These tags were hard to find and read without getting on a ladder with a flashlight, and then you had to check the code against the document to make sure you had the right valve.
+
+Other shutoff valves had locations and functions described in a document but did not have tags.
+
+This was bad if one needed to quickly find and turn off a valve.
 
 ## Approach
 
