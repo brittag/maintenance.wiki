@@ -12,26 +12,26 @@ When you move into a home or small commercial space, add a bed to a room, or vis
 * Check whether there are smoke alarms in all necessary places (state law should give specific requirements)
 * Take each smoke alarm off the ceiling or wall:
   * Check date of manufacture. [Older than 10 years? Replace.](https://www.usfa.fema.gov/downloads/pdf/publications/infographic_2016_fpw_custom.pdf) Newer than 10 years? Fill out the little paper date label on the side of the smoke detector to make it easier to check next time, and add a calendar reminder in your phone for the replacement date.
-  * Check whether it's a battery-powered smoke alarm installed over a wiring harness intended for a hardwired smoke alarm. Hardwired is better and may be required.
-* Put in ear plugs and test each smoke alarm to see if it can still make noise.
-
-This house built in the early 1900s had a bedroom with a hardwired Firex 120-538B smoke detector from the 1990s. Ceilings in other rooms showed signs of harnesses for hardwired smoke detectors that had been covered, painted over, and replaced with battery-powered smoke detectors.
+  * Check whether it's a battery-powered smoke alarm installed over a wiring harness intended for a hardwired smoke alarm. Hardwired is better and may be required by your state.
+* Put them back, put in ear plugs, and test each smoke alarm.
 
 ## Problem
 
-The best approach would be to uncover and upgrade all of the harnesses so that we could install a full set of new hardwired, interconnected smoke detectors. This ideally should be done by an electrician. [Relevant state law](https://app.leg.wa.gov/wac/default.aspx?cite=51-51-0314) only seems to [require hardwired, interconnected smoke detectors in homes built or renovated after 1980](https://nonprofithomeinspections.org/washington-state-smoke-alarm-requirements/). Checked the city's permit records available online, and couldn't find any qualifying remodels since 1980. So fixing this properly seemed to be a recommendation rather than a requirement.
+House built in the early 1900s had a bedroom with a hardwired Firex 120-538B smoke detector from the 1990s. Ceilings in other rooms showed signs of harnesses for hardwired smoke detectors that had been covered, painted over, and replaced with battery-powered smoke detectors.
+
+The best approach would have been to uncover and upgrade all of the harnesses so that we could install a full set of new hardwired, interconnected smoke detectors. Ideally this should be done by an electrician. In this case, [relevant state law](https://app.leg.wa.gov/wac/default.aspx?cite=51-51-0314) only seemed to [require hardwired, interconnected smoke detectors in homes built or renovated after 1980](https://nonprofithomeinspections.org/washington-state-smoke-alarm-requirements/). Checked the city's permit records online and couldn't find any qualifying remodels since 1980. So fixing this properly seemed to be a recommendation rather than a requirement.
 
 Scope for the time being was limited to replacing the outdated Firex smoke detector. 
 
 ## Approach
 
-Looked into whether we could use a widely-available [Kidde hardwired smoke detector kit that includes an adapter for Firex smoke detectors](https://www.homedepot.com/p/Kidde-Firex-Hardwired-Smoke-Detector-with-Ionization-Sensor-and-Adapters-21029886/100246185), but that includes a [KA-F2 adapter](https://www.kidde.com/home-safety/en/us/products/fire-safety/safety-accessories/auxiliary-devices/ka-f/) labeled as compatible with Firex models FADC, ADC, and AD. Doesn't look compatible with this household's setup.
+Looked into whether we could use a [Kidde hardwired smoke detector kit that includes an adapter for Firex smoke detectors](https://www.homedepot.com/p/Kidde-Firex-Hardwired-Smoke-Detector-with-Ionization-Sensor-and-Adapters-21029886/100246185). That's a [Kidde KA-F2 adapter](https://www.kidde.com/home-safety/en/us/products/fire-safety/safety-accessories/auxiliary-devices/ka-f/) labeled as compatible with Firex models FADC, ADC, and AD. Since this room had a Firex 120-538B, the kit doesn't look compatible.
 
-First Alert sells a [different adapter](https://www.amazon.com/First-Alert-BRK-ADF-12-Hardwire/dp/B0039PJK40) labeled as compatible with "406 (G-6), 4518 (ADC), 4618 (FADC), 484 (PG-40), 4480 (PAD), 5700 (ADH), and 499 Firex alarms", but that doesn't look compatible with this setup either.
+[First Alert sells an adapter](https://www.amazon.com/First-Alert-BRK-ADF-12-Hardwire/dp/B0039PJK40) labeled as compatible with "406 (G-6), 4518 (ADC), 4618 (FADC), 484 (PG-40), 4480 (PAD), 5700 (ADH), and 499 Firex alarms", but that doesn't look compatible either.
 
-A company sells [a replacement hardwired smoke detector kit labeled as compatible with Firex 120-538B](https://www.electricbargainstores.com/product-p/firex-repl-kit.htm). Might be a good option, but unknown seller with unknown time to deliver.
+A company sells [a replacement hardwired smoke detector kit labeled as compatible with Firex 120-538B](https://www.electricbargainstores.com/product-p/firex-repl-kit.htm). Might work, but this was an unknown seller that could take an unknown amount of time to deliver the product.
 
-Decided to replace the Firex detector with a new battery-powered smoke detector. After removing the old mounting plate, a model with a replaceable battery was too small in circumference to cover the hole properly, but a different model with a ten-year battery was wider and fit over the hole nicely. Tested it after installation to make sure it worked.
+Decided to replace the Firex detector with a new battery-powered smoke detector. After removing the old mounting plate, a First Alert model with a replaceable battery was too small in circumference to cover the hole properly, but a different model with a ten-year battery was wider and fit over the hole nicely. Tested it after installation to make sure it worked.
 
 ## Outcome
 
