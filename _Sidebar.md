@@ -17,9 +17,11 @@ Pest control
 
 Plumbing
 * [[Clear slow bathroom sink drain]]
-* [[Fix toilet that squeaks upon flushing]]
+* [[Detect leaks]]
 * [[Fit hair catcher to nonstandard shower drain]]
+* [[Fix toilet that squeaks upon flushing]]
 * [[Fix dishwasher that won't drain]]
+* [[Label water shutoff valves]]
 
 Refrigeration
 * [[Replace vintage chest freezer]]
