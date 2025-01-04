@@ -2,6 +2,7 @@ Electrical
 * [[Test outlets]]
 
 Fire safety
+* [[Dispose of unnecessary household chemicals]]
 * [[Mount fire extinguisher on wall]]
 * [[Replace outdated hardwired smoke detector]]
 
