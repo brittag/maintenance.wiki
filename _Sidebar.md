@@ -25,13 +25,14 @@ Plumbing
 * [[Fix dishwasher that won't drain]]
 * [[Label water shutoff valves]]
 
-Refrigeration
-* [[Replace vintage chest freezer]]
-
 Security
 * [[Replace commercial mortise lock]]
 * [[Replace loose knob on residential mortise lock]]
 
-Tech
+Window treatments
+* [[Install track curtains]]
+* [[Patch broken cord for blinds]]
+
+Tech stuff
 * [[Erase HP laptop that can't boot]]
 * [[Switch from Android to iPhone]]
