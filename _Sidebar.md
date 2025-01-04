@@ -58,3 +58,4 @@ Household
 * [[Maintain safe refrigerator temperature]]
 * [[Monitor and improve indoor air quality]]
 * [[Protect white engineered stone countertop]]
+* [[Set up nightlights]]
