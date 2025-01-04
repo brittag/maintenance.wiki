@@ -28,24 +28,24 @@ Steps for each pair of curtains:
 1. Launder curtains - machine wash in cold water and line dry to minimize shrinkage. This wasn't really necessary for the sheers, but the black-out curtains smelled strongly of chemicals until they were washed. Airing them out wasn't enough.
 1. Watch a couple of YouTube videos about how to install VIDGA curtains
 1. Cut second track piece to size
-1. Connect the two track pieces to form one long piece, using a connector widget provided in the track packages
+1. Connect the two track pieces to form one long track, using a connector widget provided in the track packages
 1. Mark spots for screws (they just need to be in parallel with each other)
-1. Drill pilot hole for screws; no anchor is needed when drilling into wood
+1. Drill pilot holes for screws; no anchor is needed when drilling into wood
 1. Attach one end stopper to the track (use set screw and nut to hold it in)
-1. Hem both curtains:
+1. Hem each of the two curtain panels:
    1. Measure unnecessary length from bottom to find the point that creates the correct length of curtain
    1. Iron a crease at that point
-   1. Put in hemming strip
+   1. Place hemming strip
    1. Iron in hemming strip
    1. Cut extra fabric (ideal to use pinking shears, but a normal pair of scissors works fine; these curtains are tightly woven, and I'm not too worried about losing some threads)
-1. Snap the hooks into the tops of the curtains
+1. Snap the hooks into the tops of the curtains (in my case, I put them in every 7th or 8th small loop)
 1. Put the curtains on the track
 1. Attach the other end stopper to the track
 1. Put the track up and flip the levers so it stays up
 
 ## Outcome
 
-This worked. Took a while to get everything and install it, but it wasn't very hard.
+This worked. Took a while to get everything and install it, but it wasn't hard.
 
 ## Next steps
 
