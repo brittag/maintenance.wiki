@@ -1,0 +1,49 @@
+| Aspect | Info |
+|-|-|
+| Context | Residence |
+| Date started | 2023-03 |
+| Date finished | 2024-09 |
+| Status | Complete |
+| Summary of outcome | Success |
+
+## Background
+
+For a large window, we wanted two layers of curtains: a thin sheer layer and a thick layer.
+
+## Problem
+
+Due to the structure of the window, it made sense to install track curtains instead of  traditional curtain rods.
+
+## Approach
+
+We chose the IKEA VIDGA track system. Purchased:
+
+* [Four single-track rails](https://www.ikea.com/us/en/p/vidga-single-track-rail-included-ceiling-fittings-white-20492916/) ($20 each) - We needed four because the window is wider than a single rail.
+* [Four sets of gliders with hooks](https://www.ikea.com/us/en/p/vidga-glider-with-hook-white-20483002/) ($5 each)
+* [HILJA sheer curtains](https://www.ikea.com/us/en/p/hilja-curtains-1-pair-with-heading-tape-white-50430818/) ($20) - These have a heading tape compatible with the hooks. It was helpful to go to the store in person to figure out which sheers had the desired texture.
+* [BLAHUVA black-out curtains](https://www.ikea.com/us/en/p/blahuva-black-out-curtains-1-pair-dark-blue-60519103/) ($60) - These also have a heading tape compatible with the hooks.
+* [SY iron-on hemming tape](https://www.ikea.com/us/en/p/sy-iron-on-hemming-tape-50078746/) ($3) - Skip this if you don't need to hem the curtains or if you prefer to hem them with a sewing machine. Sewing is better, but the iron-on method is easy.
+
+Steps for each pair of curtains:
+1. Measure and cut track
+1. Mark spots for screws (they just need to be in parallel with each other)
+1. Drill pilot hole for screws; no anchor is needed when drilling into wood
+1. Attach end to track (use set screw and nut to hold it in)
+1. Launder curtains - machine wash in cold water and line dry to minimize shrinkage. This wasn't really necessary for the sheers, but the black-out curtains smelled strongly of chemicals until they were washed. Airing them out wasn't enough.
+1. Hem each curtain:
+   1. Measure unnecessary length from bottom
+   1. Iron a crease near the bottom at the point that creates the correct length of curtain
+   1. Put in hemming strip
+   1. Iron in hemming strip
+   1. Cut extra fabric (ideal to use pinking shears, but a normal pair of scissors works fine; these curtains are tightly woven, and I'm not too worried about losing some threads)
+1. Install hooks on curtains
+1. Put curtains on track
+1. Put track up and flip the levers so it stays up
+
+## Outcome
+
+This worked.
+
+## Next steps
+
+None
