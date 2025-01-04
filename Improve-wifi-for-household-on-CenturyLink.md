@@ -32,3 +32,5 @@ It worked, more or less. Connection speeds mostly improved throughout the house,
 ## Next steps
 
 I would like to try a direct connection from the Calix ONT to the AC1750.
+
+Might want to replace the AC1750 with an Eero due to TP-Link being kinda shady.
