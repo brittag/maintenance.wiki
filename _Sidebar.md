@@ -44,6 +44,10 @@ Window treatments
 * [[Install track curtains]]
 * [[Patch broken cord in blinds]]
 
-Tech stuff
+Tech
 * [[Erase HP laptop that can't boot]]
 * [[Switch from Android to iPhone]]
+
+Household
+* [[Clean electric kettle that was boiled dry]]
+* [[Protect white engineered stone countertop]]
