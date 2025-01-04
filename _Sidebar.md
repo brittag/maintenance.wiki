@@ -15,6 +15,7 @@ Lighting
 
 Pest control
 * [[Get a rat out of the walls]]
+* [[Seal holes where rodents can get in]]
 
 Plumbing
 * [[Clear slow bathroom sink drain]]
