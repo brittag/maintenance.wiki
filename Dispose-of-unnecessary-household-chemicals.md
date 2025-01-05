@@ -24,11 +24,11 @@ Apply a bit of KonMari method:
 1. Household members decide what they need to keep.
 1. Put away the items to keep.
 
-For the rest of the stuff, look up your city or county instructions for disposal of household hazardous waste. Special note for people who can't drive or don't have a car: at least around here, the dropoff facilities require you to drive through in a car.
+For the rest of the stuff, look up your city or county instructions for disposal of household hazardous waste. Typically there's a dropoff location.
 
 ## Outcome
 
-I accidentally made the San Francisco household hazardous waste facility staff unhappy by showing up on foot with a box. I took the bus there, like I do for everything. They accepted my box but asked me not to do that again. They recommended [scheduling a pickup instead](https://www.recology.com/recology-san-francisco/hazardous-waste/).
+I accidentally made the San Francisco household hazardous waste facility staff unhappy by showing up on foot with a box of stuff. I took the bus there, like I do for everything. They accepted my box but asked me not to do that again; they require people to drive through the facility in a car to drop off household hazardous waste. For people who can't drive or don't have a car, they recommend [scheduling a pickup instead](https://www.recology.com/recology-san-francisco/hazardous-waste/).
 
 ## Next steps
 
