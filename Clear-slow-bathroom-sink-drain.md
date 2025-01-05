@@ -12,7 +12,7 @@ Sometimes bathroom sink drains slow down due to debris and goo in the pipe. This
 
 ## Problem
 
-Tried removing the drain stopper and applying a [plastic hair snake](https://www.homedepot.com/p/BrassCraft-20-in-Plastic-Hair-Snake-BC00112/305468409) ($3), but it didn’t find anything in this case, which meant the problem was deeper. Also tried putting some baking soda and vinegar down the drain, along with some hot water (not boiling! don't hurt your pipes!), which didn't help much. Did not want to put stronger chemicals down the drain, since they're often more harmful than helpful.
+Tried removing the drain stopper and applying a [plastic hair snake](https://www.homedepot.com/p/BrassCraft-20-in-Plastic-Hair-Snake-BC00112/305468409) ($3), but it didn’t find anything, which meant the problem was deeper. Also tried putting some baking soda and vinegar down the drain, along with some hot water (not boiling! don't hurt your pipes!), which didn't help much. Did not want to put stronger chemicals down the drain, since they're often more harmful than helpful.
 
 ## Approach
 
