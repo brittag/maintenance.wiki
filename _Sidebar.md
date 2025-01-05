@@ -60,5 +60,5 @@ Household
 * [[Maintain safe refrigerator temperature]]
 * [[Monitor and improve indoor air quality]]
 * [[Protect white engineered stone countertop]]
-* [[Resolve odd woodpecker noise from refrigerator]]
+* [[Resolve woodpecker noise from refrigerator]]
 * [[Set up nightlights]]
