@@ -12,7 +12,7 @@ For a large window, we wanted two layers of curtains: a thin sheer layer and a t
 
 ## Problem
 
-We wanted to install track curtains into the top of the window nook, instead of curtain rods on brackets that stick out into the room.
+We wanted to install track curtains into the top of the window nook, instead of installing curtain rods on brackets that stick out into the room.
 
 ## Approach
 
