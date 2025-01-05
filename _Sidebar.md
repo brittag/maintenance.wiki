@@ -1,4 +1,5 @@
 Electrical
+* [[Measure electricity used by a device]]
 * [[Test outlets]]
 
 Fire safety
