@@ -31,6 +31,7 @@ Steps for each pair of curtains:
 1. Connect the two track pieces to form one long track, using a connector widget provided in the track packages
 1. Mark spots for screws (they just need to be in parallel with each other)
 1. Drill pilot holes for screws; no anchor is needed when drilling into wood
+1. Screw in the ceiling brackets/levers
 1. Attach one end stopper to the track (use set screw and nut to hold it in)
 1. Hem each of the two curtain panels:
    1. Measure unnecessary length from bottom to find the point that creates the correct length of curtain
