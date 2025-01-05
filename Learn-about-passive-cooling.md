@@ -2,7 +2,7 @@
 |-|-|
 | Context | Residence |
 | Date started | Summer 2023 |
-| Date finished | N/A |
+| Date finished |  |
 | Status | Working on it |
 | Summary of outcome | Improved, not great yet |
 
@@ -23,19 +23,18 @@ Useful resources:
 Things that have seemed to help during hot weather:
 * Put reflective insulating material (from pandemic-era grocery delivery boxes) in south-facing windows to block the sun
 * Have some decent-quality thermometers in the home to help evaluate whether outdoor or indoor temperatures are warmer
-* When the outside is cooler than inside (typically between 5-6 pm and bedtime, and between waking and 9-10 am):
+* When the outside is cooler than inside (typically between 5-6 pm and 9-10 am):
   * Open windows
   * Turn on strategically-placed fans
   * Turn on bathroom fan to try to suck in additional outside air
   * Open exterior door for additional airflow when possible
-  * Not sure whether overhead fan should be on or off
 * When the inside is cooler than outside but still pretty warm:
   * Turn on overhead fan to improve comfort
   * Mostly keep bathroom fan off to minimize intake of outside air
 
 ## Outcome
 
-It's a bit of work to do every day, but it helps if you do it.
+It's a bit of work to do every day, but it helps.
 
 ## Next steps
 
