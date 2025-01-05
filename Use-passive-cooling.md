@@ -3,7 +3,7 @@
 | Context | Residence |
 | Date started | Summer 2023 |
 | Date finished |  |
-| Status | Working on it |
+| Status | Waiting for summer |
 | Summary of outcome | Improved, not great yet |
 
 ## Background
