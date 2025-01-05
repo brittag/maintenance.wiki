@@ -28,7 +28,7 @@ For the rest of the stuff, look up your city or county instructions for disposal
 
 ## Outcome
 
-I accidentally made the San Francisco household hazardous waste facility staff unhappy by showing up on foot with a box. I took the bus there, like I do for everything. They accepted my box but asked me not to do that again.
+I accidentally made the San Francisco household hazardous waste facility staff unhappy by showing up on foot with a box. I took the bus there, like I do for everything. They accepted my box but asked me not to do that again. They recommended [scheduling a pickup instead](https://www.recology.com/recology-san-francisco/hazardous-waste/).
 
 ## Next steps
 
