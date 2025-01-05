@@ -18,3 +18,7 @@ From ["Fourth Dimension in Building: Strategies for Avoiding Obsolescence" (1993
 From ["Public Facilities Management: Moving toward crisis" by Rebecca Smith (2017)](https://www.researchgate.net/figure/Deferred-Maintenance-Leads-to-Poor-Condition-of-Assets_fig1_330348046):
 
 ![Deferred-Maintenance-Leads-to-Poor-Condition-of-Assets](https://github.com/user-attachments/assets/950ccf42-5474-4bf2-92cd-a1571ff2caca)
+
+[Asphalt road maintenance](https://www.pavetechinc.com/preventive-asphalt-road-maintenance/):
+
+<img width="580" alt="extend-pavement-life" src="https://github.com/user-attachments/assets/d0fa6762-973c-4f60-a19c-4f8b16fb1901" />
