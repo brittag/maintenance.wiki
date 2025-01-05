@@ -11,6 +11,10 @@ From a [NASA document about Facilities Maintenance and Operations Management (20
 
 ![NPR8831 2FC9G1](https://github.com/user-attachments/assets/4b892e87-6976-44a5-831d-822843533fdc)
 
+From ["Fourth Dimension in Building: Strategies for Avoiding Obsolescence" (1993)](https://doi.org/10.17226/2124), [chapter 2](https://nap.nationalacademies.org/read/2124/chapter/4), figure 5:
+
+![img00004](https://github.com/user-attachments/assets/cfbeee3b-b9b5-4fc6-8e53-27a3ddc95dc9)
+
 From ["Public Facilities Management: Moving toward crisis" by Rebecca Smith (2017)](https://www.researchgate.net/figure/Deferred-Maintenance-Leads-to-Poor-Condition-of-Assets_fig1_330348046):
 
 ![Deferred-Maintenance-Leads-to-Poor-Condition-of-Assets](https://github.com/user-attachments/assets/950ccf42-5474-4bf2-92cd-a1571ff2caca)
