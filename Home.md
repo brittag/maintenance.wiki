@@ -1,6 +1,6 @@
 > [_"There is a kind of love called maintenance"_](https://www.thereader.org.uk/live-stream-atlas-by-u-a-fanthorpe/)
 
-I grew up in buildings managed by external entities, where you filled out a form if something wasn't working. At 17 I read [_How Buildings Learn: What Happens After They're Built_](https://en.wikipedia.org/wiki/How_Buildings_Learn) and found it fascinating. Several years ago the monkey's paw curled, and I had to start learning how to take care of buildings. This wiki has some notes - on desktop, see the list in the sidebar (on mobile, scroll down for the list).
+I grew up in buildings managed by external entities, where you filled out a form if something wasn't working. At 17 I read [_How Buildings Learn: What Happens After They're Built_](https://en.wikipedia.org/wiki/How_Buildings_Learn) and found it fascinating. Well, like many people, eventually I had to start learning how to take care of buildings. This wiki has some of my notes - on desktop, see the list in the sidebar (on mobile, scroll down for the list).
 
 ## Interesting pictures
 
