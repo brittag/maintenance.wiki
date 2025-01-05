@@ -12,7 +12,7 @@ According to San Francisco [Neighborhood Emergency Response Team (NERT)](https:/
 
 ## Problem
 
-When I learned about this, I lived in a household that had lots of containers of leftover chemicals: solvents, polishes, sprays, etc. Present and former housemates had stuck them under the sink or in the storage area in case they might be useful later, or because they didn't know what else to do with them.
+When I learned about this, I lived in a household that had lots of leftover chemicals: solvents, polishes, bug sprays, etc. Present and former housemates had stuck them in the cabinet under the sink and other storage areas in case they might be useful later, or because they didn't know what else to do with them.
 
 ## Approach
 
@@ -28,8 +28,8 @@ For the rest of the stuff, look up your city or county instructions for disposal
 
 ## Outcome
 
-I accidentally made the San Francisco household hazardous waste facility staff unhappy by showing up on foot with a box. I took the bus there, like I do for everything! They accepted my box but asked me not to do that again.
+I accidentally made the San Francisco household hazardous waste facility staff unhappy by showing up on foot with a box. I took the bus there, like I do for everything. They accepted my box but asked me not to do that again.
 
 ## Next steps
 
-Review your stash of chemicals periodically. Maybe every couple years, depending on how quickly your household gathers this type of stuff.
+Review your stash of chemicals periodically, depending on how quickly your household gathers this type of stuff.
