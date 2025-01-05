@@ -23,7 +23,7 @@ Useful resources:
 Things that have seemed to help during hot weather:
 * Put reflective insulating material (from pandemic-era grocery delivery boxes) in south-facing windows to block the sun
 * Have some decent-quality thermometers in the home to help evaluate whether outdoor or indoor temperatures are warmer
-* When the outside is cooler than inside (typically between 5-6 pm and 9-10 am):
+* When the outside is cooler than inside (typically between 5 pm and 10 am):
   * Open windows
   * Turn on strategically-placed fans
   * Turn on bathroom fan to try to suck in additional outside air
