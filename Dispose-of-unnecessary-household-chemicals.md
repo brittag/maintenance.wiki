@@ -28,7 +28,7 @@ For the rest of the stuff, look up your city or county instructions for disposal
 
 ## Outcome
 
-I accidentally made the San Francisco household hazardous waste facility staff unhappy by showing up on foot with a box of stuff. I took the bus there, like I do for everything. They accepted my box but asked me not to do that again; they require people to drive through the facility in a car to drop off household hazardous waste. For people who can't drive or don't have a car, they recommend [scheduling a pickup instead](https://www.recology.com/recology-san-francisco/hazardous-waste/).
+I accidentally made the San Francisco household hazardous waste facility staff unhappy by taking the bus there and showing up on foot with a box of stuff. They accepted my box but asked me not to do that again; they require people to drive through the facility in a car to drop off household hazardous waste. Sorry! For people like me who can't drive or don't have a car, they recommend [scheduling a household hazardous waste pickup](https://www.recology.com/recology-san-francisco/hazardous-waste/). Not every area offers that option, so you might need to ask for a favor from a friend.
 
 ## Next steps
 
