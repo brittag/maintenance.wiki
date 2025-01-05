@@ -10,8 +10,8 @@ Fire safety
 Heating and cooling
 * [[Improve weatherproofing for casement windows]]
 * [[Improve weatherproofing for door with nonstandard threshold]]
-* [[Learn about passive cooling]]
 * [[Replace heater toggle switches with timer switches]]
+* [[Use passive cooling]]
 
 Lighting
 * [[Replace bulb in bathroom light/fan/heater combo]]
