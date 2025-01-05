@@ -12,7 +12,7 @@ Residence built in the 1920s.
 
 ## Problem
 
-The home had signs that some of its electrical outlets were incorrectly installed, including that a power strip with a "grounded" indicator didn't light up as expected. This is a safety problem.
+The home had signs that some of its electrical outlets were incorrectly installed, including that a power strip with a "grounded" indicator didn't light up as expected.
 
 ## Approach
 
