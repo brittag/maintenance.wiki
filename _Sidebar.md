@@ -40,7 +40,6 @@ Plumbing
 * [[Fix toilet that squeaks upon flushing]]
 * [[Label pipes]]
 * [[Label water shutoff valves]]
-* [[Learn about washing machine water valves]]
 
 Security
 * [[Replace commercial mortise lock]]
