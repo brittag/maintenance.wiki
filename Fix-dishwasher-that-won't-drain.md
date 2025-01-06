@@ -38,4 +38,4 @@ This worked.
 
 ## Next steps
 
-If you juice lemons and want to put the lemon juicer into the dishwasher, scrape off the seeds first. Also avoid putting other small seeds into the dishwasher, like sunflower seeds and pine nuts, because they can get stuck in the impeller.
+If you juice lemons and want to put the lemon juicer into the dishwasher, scrape off the seeds first. Also avoid putting other small seeds into the dishwasher, like sunflower seeds and pine nuts, because they can get stuck in the drain pump impeller.
