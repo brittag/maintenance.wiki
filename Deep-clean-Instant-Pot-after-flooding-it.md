@@ -22,7 +22,7 @@ Once I forgot to put the silicone ring into the lid before cooking beans. After 
 
 This worked!
 
-A year later I accidentally dumped wet lentils into the machine without the inner cooking pot in place. After letting it dry out, I was able to gently shake out some of the lentils, but others were stuck in there. I was able to disassemble it, get the rest of the lentils out, and reassemble it.
+A year later I accidentally dumped wet lentils into the machine without the inner cooking pot in place. After letting it dry, I was able to shake out some of the lentils, but others were stuck in there. I was able to disassemble it, get the rest of the lentils out, and reassemble it.
 
 ## Next steps
 
