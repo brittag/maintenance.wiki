@@ -1,6 +1,6 @@
 | Aspect | Info |
 |-|-|
-| Context | Shared kitchen |
+| Context | Residence |
 | Date started | 2024-06 |
 | Date finished | 2024-06 |
 | Status | Complete |
