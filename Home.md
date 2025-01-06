@@ -2,6 +2,11 @@
 
 I grew up in buildings managed by external entities, where you filled out a form if something wasn't working. At 17 I read [_How Buildings Learn: What Happens After They're Built_](https://en.wikipedia.org/wiki/How_Buildings_Learn) and found it fascinating. Well, like many people, eventually I had to start learning how to take care of buildings. This wiki has some of my notes - on desktop, see the list in the sidebar (on mobile, scroll down below the diagrams for the list).
 
+## Resources
+
+* [iFixit appliance repair guides](https://www.ifixit.com/Device/Appliance)
+* [John Mehan's wiki](https://wiki.jmehan.com/display/KNOW/Wiki.jmehan.com) - another person's collection of things learned!
+
 ## Interesting pictures
 
 From _How Buildings Learn_:
