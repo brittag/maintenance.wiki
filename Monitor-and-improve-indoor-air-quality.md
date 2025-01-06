@@ -25,7 +25,7 @@ Portable CO2 monitoring, along with temperature and humidity, also useful for tr
 Powerful dehumidification for damp areas, such as a finished basement:
 [Frigidaire 50 Pint Dehumidifier](https://www.amazon.com/dp/B0BHCJX7Y1/?tag=thewire06-20&linkCode=xm2&ascsubtag=F0401HZT0RY86K7DGBSJSG7R0AVGF&th=1) ($248).
 
-Outside the home, personal wearable air purifiers (aka respirators): 3M Aura N95 9205+
+Personal wearable air purifiers (aka respirators): 3M Aura N95 9205+. Mostly for outside the home, but occasionally useful inside if doing something dusty.
 
 ## Outcome
 
