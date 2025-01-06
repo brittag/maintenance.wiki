@@ -8,6 +8,7 @@ Fire safety
 * [[Dispose of unnecessary household chemicals]]
 * [[Mount fire extinguisher on wall]]
 * [[Replace outdated hardwired smoke detector]]
+* [[Replace copper phone lines for fire alarm control system]]
 
 Heating, ventilation, and cooling
 * [[Improve weatherproofing for casement windows]]
@@ -39,7 +40,6 @@ Plumbing
 * [[Fix toilet that squeaks upon flushing]]
 * [[Label pipes]]
 * [[Label water shutoff valves]]
-* [[Learn about backflow prevention]]
 * [[Learn about washing machine water valves]]
 
 Security
@@ -48,10 +48,6 @@ Security
 
 Structure
 * [[Learn about components of stucco walls]]
-
-Telephone
-* [[Find rate info for AT&T copper phone lines]]
-* [[Replace phone lines for fire alarm control system]]
 
 Wifi
 * [[Improve wifi for household on CenturyLink]]
@@ -64,4 +60,3 @@ Window treatments
 
 Tech
 * [[Erase HP laptop that can't boot]]
-* [[Switch from Android to iPhone]]
