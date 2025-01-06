@@ -1,6 +1,6 @@
 | Aspect | Info |
 |-|-|
-| Context | Single-family home |
+| Context | Single-family house |
 | Date started | 2024-12 |
 | Date finished | 2025-01 |
 | Status | Complete |
