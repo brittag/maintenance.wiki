@@ -17,7 +17,7 @@ When you move into a home, add a bed to a room, or visit family members who may 
 
 ## Problem
 
-House built in the early 1900s had a bedroom with a hardwired Firex 120-538B smoke detector from the 1990s. Ceilings in other rooms showed signs of harnesses for hardwired smoke detectors that had been covered, painted over, and replaced with battery-powered smoke detectors.
+Home built in the early 1900s had a bedroom with a hardwired Firex 120-538B smoke detector from the 1990s. Ceilings in other rooms showed signs of harnesses for hardwired smoke detectors that had been covered, painted over, and replaced with battery-powered smoke detectors.
 
 The best approach would have been to uncover and upgrade all of the harnesses so that we could install a full set of new hardwired, interconnected smoke detectors. Ideally this should be done by an electrician. In this case, [relevant state law](https://app.leg.wa.gov/wac/default.aspx?cite=51-51-0314) only seemed to [require hardwired, interconnected smoke detectors in homes built or renovated after 1980](https://nonprofithomeinspections.org/washington-state-smoke-alarm-requirements/). Checked the city's permit records online and couldn't find any qualifying remodels since 1980. So fixing this properly seemed to be a recommendation rather than a requirement.
 
@@ -39,4 +39,4 @@ The relevant bedroom has a new, working battery-powered smoke detector.
 
 ## Next steps
 
-House should still get upgraded to a new set of hardwired, interconnected smoke detectors.
+Home should still get upgraded to a new set of hardwired, interconnected smoke detectors.
