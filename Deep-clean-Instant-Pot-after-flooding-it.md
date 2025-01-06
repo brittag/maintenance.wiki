@@ -16,7 +16,7 @@ Once I forgot to put the silicone ring into the lid before cooking beans. After 
 
 ## Approach
 
-[This YouTube video](https://www.youtube.com/watch?v=l4D8sLPZ3G0) shows how to take apart your Instant Pot so that you can clean all the inner surfaces, then put it back together. Just need a couple of screwdrivers and a little patience.
+[This YouTube video](https://www.youtube.com/watch?v=l4D8sLPZ3G0) shows how to take apart your Instant Pot so that you can clean all the inner surfaces, then put it back together. You need a tiny screwdriver (precision screwdriver) and a normal-size one.
 
 ## Outcome
 
