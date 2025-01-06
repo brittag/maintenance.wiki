@@ -15,7 +15,7 @@ Heating, ventilation, and cooling
 * [[Use passive cooling]]
 
 Kitchen
-* [[Clean electric kettle that was boiled dry]]
+* [[Clean electric kettle after boiling it dry]]
 * [[Deep-clean Instant Pot after flooding it]]
 * [[Maintain safe refrigerator temperature]]
 * [[Protect white engineered stone countertop]]
