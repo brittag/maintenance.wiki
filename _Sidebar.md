@@ -1,3 +1,5 @@
+[[Recurring maintenance: walls‐in]]
+
 Electrical
 * [[Measure electricity used by a device]]
 * [[Test outlets]]
