@@ -8,7 +8,7 @@
 
 ## Background
 
-Bosch dishwasher purchased in 2020.
+Bosch SilencePlus 44dBA dishwasher purchased in 2020.
 
 ## Problem
 
