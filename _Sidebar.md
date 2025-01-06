@@ -15,7 +15,6 @@ Heating, ventilation, and cooling
 * [[Use passive cooling]]
 
 Kitchen
-* [[Clean electric kettle after boiling it dry]]
 * [[Deep-clean Instant Pot after flooding it]]
 * [[Fix dishwasher that won't drain]]
 * [[Maintain safe refrigerator temperature]]
