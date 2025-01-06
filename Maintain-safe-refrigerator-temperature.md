@@ -12,7 +12,7 @@ Occasionally refrigerators stop cooling correctly and need repair or replacement
 
 ## Problem
 
-I ran into this in a shared apartment. Milk kept going bad faster than expected, but the fridge was still somewhat cool, so it took us a while to realize that the fridge was not keeping a low enough temperature. This is a food safety issue.
+I ran into this problem when milk kept going bad faster than expected, but the fridge was still somewhat cool, so it took us a while to realize that the fridge was not keeping a low enough temperature.
 
 ## Approach
 
@@ -22,7 +22,7 @@ Get a fridge thermometer and put it in your fridge. Glance at it regularly to ch
 
 ## Outcome
 
-It's helpful.
+If my current fridge goes bad, I expect to figure that out relatively quickly because of this thermometer.
 
 ## Next steps
 
