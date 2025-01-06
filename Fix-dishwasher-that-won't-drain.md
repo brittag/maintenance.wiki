@@ -28,7 +28,7 @@ Checked the dishwasher air gap using the following steps (no tools needed):
 1. Put the air gap back together
 1. Try running the dishwasher again
 
-[Diagram of air gap](https://www.mrappliance.com/blog/dishwasher-air-gap/):
+[Diagram of air gap](https://www.mrappliance.com/blog/dishwasher-air-gap/), which explains why this blockage prevented the dishwasher from draining:
 
 <img width="600" alt="mra-dishwasher-air-gap-alternatives-(1)" src="https://github.com/user-attachments/assets/db8feda0-6c27-4a7f-86f1-ec6d88cc13ba" />
 
