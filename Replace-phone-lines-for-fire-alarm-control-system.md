@@ -1,6 +1,6 @@
 | Aspect | Info |
 |-|-|
-| Context | Multi-family residential |
+| Context | Small multi-family residential |
 | Date started | 2024-04 |
 | Date finished | 2024-10 |
 | Status | Complete |
