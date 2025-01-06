@@ -12,7 +12,7 @@ Wildfire smoke, COVID, road dust, combustion byproducts from cooking with gas...
 
 ## Problem
 
-Ran into this particularly when there was a lot of wildfire smoke outside, but the inside of the home was uncomfortably hot and muggy. How to figure out how to balance ventilation and air purification? We needed to be able to measure and modify air quality.
+Ran into this particularly when there was a lot of wildfire smoke outside, while the inside of the home was uncomfortably hot and muggy. How to figure out how to balance ventilation and air purification? We needed to be able to measure and modify air quality.
 
 ## Approach
 
@@ -29,7 +29,7 @@ Powerful dehumidification for damp areas, such as a finished basement:
 
 ## Outcome
 
-These things help!
+These things have helped!
 
 ## Next steps
 
