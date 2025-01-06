@@ -1,5 +1,3 @@
-[[Recurring maintenance: walls‐in]]
-
 Electrical
 * [[Test outlets]]
 
@@ -41,3 +39,5 @@ Window treatments
 
 Tech
 * [[Erase HP laptop that can't boot]]
+
+[[Recurring maintenance: walls‐in]]
