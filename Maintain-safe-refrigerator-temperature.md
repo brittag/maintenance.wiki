@@ -12,7 +12,7 @@ Occasionally refrigerators stop cooling correctly and need repair or replacement
 
 ## Problem
 
-I ran into this problem when milk kept going bad faster than expected, but the fridge was still somewhat cool, so it took us a while to realize that the fridge was not keeping a low enough temperature.
+I ran into this problem when milk kept going bad faster than expected, but the fridge was still somewhat cool, so it took us a while to realize that the fridge was not keeping a low enough temperature. A part had worn out.
 
 ## Approach
 
