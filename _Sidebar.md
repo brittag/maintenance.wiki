@@ -7,14 +7,22 @@ Fire safety
 * [[Mount fire extinguisher on wall]]
 * [[Replace outdated hardwired smoke detector]]
 
-Heating and cooling
+Heating, ventilation, and cooling
 * [[Improve weatherproofing for casement windows]]
 * [[Improve weatherproofing for door with nonstandard threshold]]
+* [[Monitor and improve indoor air quality]]
 * [[Replace heater toggle switches with timer switches]]
 * [[Use passive cooling]]
 
+Kitchen
+* [[Clean electric kettle that was boiled dry]]
+* [[Maintain safe refrigerator temperature]]
+* [[Protect white engineered stone countertop]]
+* [[Resolve woodpecker noise from refrigerator]]
+
 Lighting
 * [[Replace bulb in bathroom light/fan/heater combo]]
+* [[Set up nightlights]]
 
 Pest control
 * [[Get a rat out of the walls]]
@@ -54,11 +62,3 @@ Window treatments
 Tech
 * [[Erase HP laptop that can't boot]]
 * [[Switch from Android to iPhone]]
-
-Household
-* [[Clean electric kettle that was boiled dry]]
-* [[Maintain safe refrigerator temperature]]
-* [[Monitor and improve indoor air quality]]
-* [[Protect white engineered stone countertop]]
-* [[Resolve woodpecker noise from refrigerator]]
-* [[Set up nightlights]]
