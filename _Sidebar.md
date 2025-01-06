@@ -19,7 +19,7 @@ Kitchen
 * [[Deep-clean Instant Pot after flooding it]]
 * [[Maintain safe refrigerator temperature]]
 * [[Protect white engineered stone countertop]]
-* [[Resolve woodpecker noise from refrigerator]]
+* [[Resolve issues with LG refrigerator]]
 
 Lighting
 * [[Replace bulb in bathroom light/fan/heater combo]]
