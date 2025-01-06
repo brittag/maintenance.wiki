@@ -17,6 +17,7 @@ Heating, ventilation, and cooling
 Kitchen
 * [[Clean electric kettle after boiling it dry]]
 * [[Deep-clean Instant Pot after flooding it]]
+* [[Fix dishwasher that won't drain]]
 * [[Maintain safe refrigerator temperature]]
 * [[Protect white engineered stone countertop]]
 * [[Resolve issues with LG refrigerator]]
@@ -34,7 +35,6 @@ Plumbing
 * [[Detect leaks]]
 * [[Fit hair catcher to square shower drain]]
 * [[Fix toilet that squeaks upon flushing]]
-* [[Fix dishwasher that won't drain]]
 * [[Label pipes]]
 * [[Label water shutoff valves]]
 * [[Learn about backflow prevention]]
