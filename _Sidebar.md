@@ -20,7 +20,7 @@ Kitchen
 * [[Fix dishwasher that won't drain]]
 * [[Maintain safe refrigerator temperature]]
 * [[Protect white engineered stone countertop]]
-* [[Resolve issues with LG refrigerator]]
+* [[Resolve refrigerator woodpecker noise]]
 
 Lighting
 * [[Replace bulb in bathroom light/fan/heater combo]]
