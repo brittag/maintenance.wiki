@@ -26,4 +26,4 @@ It's helpful.
 
 ## Next steps
 
-Buy some for friends and family and give them as gifts!
+Buy some for friends and family and give them as gifts. Fun stocking stuffer!
