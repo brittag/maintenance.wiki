@@ -12,11 +12,11 @@ Wildfire smoke, COVID, road dust, combustion byproducts from cooking with gas...
 
 ## Problem
 
-Ran into this particularly when there was a lot of wildfire smoke outside, but the inside of the home was uncomfortably hot and muggy. How to figure out how to balance ventilation, air purification, humidity? We needed to be able to measure and modify air quality.
+Ran into this particularly when there was a lot of wildfire smoke outside, but the inside of the home was uncomfortably hot and muggy. How to figure out how to balance ventilation and air purification? We needed to be able to measure and modify air quality.
 
 ## Approach
 
-HEPA air purification: [Coway Airmega AP-1512HH](https://www.amazon.com/dp/B00BTKAPUU/?tag=thewire06-20&linkCode=xm2&ascsubtag=F0401HZT0QH7PFDPAWSWT7DTCW6SQ&th=1) ($163) for smaller rooms, along with [Coway AP-2015F Airmega 400](https://www.amazon.com/Coway-Airmega-Purifier-sq-ft-White/dp/B01C9RIACG?th=1) ($350) for larger rooms. The knockoff replacement filters from Cabiclean are fine.
+HEPA air filter: [Coway Airmega AP-1512HH](https://www.amazon.com/dp/B00BTKAPUU/?tag=thewire06-20&linkCode=xm2&ascsubtag=F0401HZT0QH7PFDPAWSWT7DTCW6SQ&th=1) ($163) for smaller rooms, along with [Coway AP-2015F Airmega 400](https://www.amazon.com/Coway-Airmega-Purifier-sq-ft-White/dp/B01C9RIACG?th=1) ($350) for larger rooms. The knockoff replacement filters from Cabiclean are fine.
 
 Personal wearable air purifiers (aka respirators): 3M Aura N95 9205+
 
