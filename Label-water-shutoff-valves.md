@@ -1,6 +1,6 @@
 | Aspect | Info |
 |-|-|
-| Context | Multi-family residential |
+| Context | Small multi-family residential |
 | Date started | 2024-01 |
 | Date finished | 2024-05 |
 | Status | Complete |
@@ -8,7 +8,7 @@
 
 ## Background
 
-The relevant building has a lot of water shutoff valves in shared areas, and various people may need to find and use them.
+Building has a lot of water shutoff valves in shared areas, and various people may need to find and use them.
 
 ## Problem
 
