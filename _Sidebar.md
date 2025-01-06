@@ -1,7 +1,7 @@
 [[Recurring maintenance: walls‐in]]
 
 Electrical
-* [[Measure electricity used by a device]]
+* [[Measure electricity used by an appliance]]
 * [[Test outlets]]
 
 Fire safety
@@ -47,7 +47,7 @@ Security
 * [[Replace loose knob on residential mortise lock]]
 
 Structure
-* [[Learn about components of stucco walls]]
+* [[Learn about window installation in stucco wall]]
 
 Wifi
 * [[Improve wifi for household on CenturyLink]]
