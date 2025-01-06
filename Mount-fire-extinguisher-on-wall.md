@@ -1,6 +1,6 @@
 | Aspect | Info |
 |-|-|
-| Context | Residence or small commercial space |
+| Context | Residence, shared kitchen, or small commercial space |
 | Date started | 2022-10 |
 | Date finished | 2022-11 |
 | Status | Complete |
