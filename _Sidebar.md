@@ -16,6 +16,7 @@ Heating, ventilation, and cooling
 
 Kitchen
 * [[Clean electric kettle that was boiled dry]]
+* [[Deep-clean Instant Pot after flooding it]]
 * [[Maintain safe refrigerator temperature]]
 * [[Protect white engineered stone countertop]]
 * [[Resolve woodpecker noise from refrigerator]]
