@@ -14,7 +14,7 @@ Eljer brand toilet, 1.6 gpf
 
 The toilet fill tube started popping off of the overflow pipe occasionally. This was an unpleasant surprise because it made water spray out between the tank and the tank lid.
 
-I saw that the fill tube was tucked into a little hole on the overflow pipe but didn't have a clip to hold it. A long flush lever was bumping slightly into the fill tube, but that only seemed like part of the problem. I wanted a fill tube clip but couldn't find anyone selling one by itself. I bent a paper clip into a fill tube clip as a temporary measure, which helped.
+I saw that the fill tube was tucked into a little hole on the overflow pipe but didn't have a clip to hold it. A long flush lever was bumping slightly into the fill tube, but that seemed like only part of the problem. I wanted a fill tube clip but couldn't find anyone selling one by itself. I bent a paper clip into a fill tube clip as a temporary measure, which helped.
 
 Then the toilet started to squeak when flushing. Eventually the toilet started to run by itself occasionally, even though the flapper was fine, which told me that I really needed to deal with whatever was wrong.
 
