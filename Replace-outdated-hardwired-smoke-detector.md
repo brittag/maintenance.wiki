@@ -32,8 +32,8 @@ Retrofit options that did not look promising:
 * [First Alert sells a BRK ADF-12 adapter](https://www.amazon.com/First-Alert-BRK-ADF-12-Hardwire/dp/B0039PJK40) labeled as compatible with "406 (G-6), 4518 (ADC), 4618 (FADC), 484 (PG-40), 4480 (PAD), 5700 (ADH), and 499 Firex alarms", but that doesn't look compatible either.
 
 Retrofit options that might work:
-* A company sells [a replacement hardwired smoke detector kit labeled as compatible with Firex 120-538B](https://www.electricbargainstores.com/product-p/firex-repl-kit.htm) ($27). Looks suitable, but this was an unknown seller that could take an unknown amount of time to deliver the product.
-* That kit includes an adapter you can buy on its own: [Kidde KA-F adapter](https://www.amazon.com/Kidde-KA-F-Convert-Adapter-Installation/dp/B00K2C39I6) ($26 for 6, $4.30 each). It has reviews that say it's compatible with Firex 120-538B if you "clip the center plastic piece off to make the adapter fit snugly".
+* A company sells [a replacement hardwired smoke detector kit labeled as compatible with Firex 120-538B connectors](https://www.electricbargainstores.com/product-p/firex-repl-kit.htm) ($27). Looks suitable, but this was an unknown seller that could take an unknown amount of time to deliver the product.
+* That kit includes an adapter you can buy on its own: [Kidde KA-F adapter](https://www.amazon.com/Kidde-KA-F-Convert-Adapter-Installation/dp/B00K2C39I6) ($26 for 6, $4.30 each). It has reviews that say it's compatible with Firex 120-538B connectors if you "clip the center plastic piece off to make the adapter fit snugly".
 
 Decided to replace the Firex detector with one of the new battery-powered smoke detectors that we already had. After removing the old mounting plate, a First Alert model with a replaceable battery was too small to cover the hole properly, but a different model with a ten-year battery was wider and fit over the hole nicely. Tested it after installation to make sure it worked.
 
