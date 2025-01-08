@@ -33,7 +33,7 @@ Retrofit options that might work:
 * A company sells [a replacement hardwired smoke detector kit labeled as compatible with Firex 120-538B](https://www.electricbargainstores.com/product-p/firex-repl-kit.htm) ($27). Looks suitable, but this was an unknown seller that could take an unknown amount of time to deliver the product.
 * That kit includes the [Kidde KA-F adapter](https://www.amazon.com/Kidde-KA-F-Convert-Adapter-Installation/dp/B00K2C39I6) ($26 for 6, $4.30 each), which has reviews that say it's compatible with Firex 120-538B if you "clip the center plastic piece off to make the adapter fit snugly".
 
-Decided to replace the Firex detector with a new battery-powered smoke detector that we already had. After removing the old mounting plate, a First Alert model with a replaceable battery was too small to cover the hole properly, but a different model with a ten-year battery was wider and fit over the hole nicely. Tested it after installation to make sure it worked.
+Decided to replace the Firex detector with one of the new battery-powered smoke detectors that we already had. After removing the old mounting plate, a First Alert model with a replaceable battery was too small to cover the hole properly, but a different model with a ten-year battery was wider and fit over the hole nicely. Tested it after installation to make sure it worked.
 
 ## Outcome
 
