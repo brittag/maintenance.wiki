@@ -41,4 +41,4 @@ The relevant bedroom has a new, working battery-powered smoke detector.
 
 ## Next steps
 
-Home should still get upgraded to a new set of hardwired, interconnected smoke detectors, ideally [dual-sensor (both ionizing and photoelectric)](https://www.nfpa.org/education-and-research/home-fire-safety/smoke-alarms/ionization-vs-photoelectric).
+Home should still get upgraded to a new set of hardwired, interconnected smoke detectors, ideally [dual-sensor (both ionization and photoelectric)](https://www.nfpa.org/education-and-research/home-fire-safety/smoke-alarms/ionization-vs-photoelectric).
