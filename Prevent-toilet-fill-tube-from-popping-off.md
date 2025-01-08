@@ -20,7 +20,7 @@ Then the toilet started to squeak when flushing. Eventually the toilet started t
 
 ## Approach
 
-My friend recognized the squeak as the sound of a worn-out fill valve. The solution was to replace the fill valve. This also solved the fill tube problem, because it came with a new fill tube and fill tube clip!
+My friend recognized the squeak as the sound of a worn-out fill valve. The solution was to replace the fill valve. This also solved the water spray problem, because it came with a new fill tube and fill tube clip!
 
 Steps included:
 
