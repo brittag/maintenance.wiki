@@ -19,9 +19,11 @@ When you move into a home, add a bed to a room, or visit family members who may 
 
 Home built in the early 1900s had a bedroom with a hardwired Firex 120-538B smoke detector from the 1990s. Ceilings in other rooms showed signs of harnesses for hardwired smoke detectors that had been covered, painted over, and replaced with battery-powered smoke detectors.
 
-The best approach would have been to uncover and upgrade all of the harnesses so that we could install a full set of new hardwired, interconnected smoke detectors. Ideally this should be done by an electrician, but [it shouldn't be too hard](https://www.youtube.com/watch?v=RWIL10XXDFU). In this case, [relevant state law](https://app.leg.wa.gov/wac/default.aspx?cite=51-51-0314) only seemed to [require hardwired, interconnected smoke detectors in homes built or renovated after 1980](https://nonprofithomeinspections.org/washington-state-smoke-alarm-requirements/). Checked the city's permit records online and couldn't find any qualifying remodels since 1980. So fixing this properly seemed to be a recommendation rather than a requirement.
+The best approach would have been to uncover and upgrade all of the harnesses so that we could install a full set of new hardwired, interconnected smoke detectors. Rewiring the connectors to support new smoke detectors [shouldn't be too hard](https://www.youtube.com/watch?v=RWIL10XXDFU). However, many tasks in this house turn out to be surprisingly complicated because of botched DIY efforts by past owners.
 
-Scope for the time being was limited to replacing the outdated Firex smoke detector. 
+In this case, [relevant state law](https://app.leg.wa.gov/wac/default.aspx?cite=51-51-0314) only seemed to [require hardwired, interconnected smoke detectors in homes built or renovated after 1980](https://nonprofithomeinspections.org/washington-state-smoke-alarm-requirements/). Checked the city's permit records online and couldn't find any qualifying remodels since 1980. So fixing this properly seemed to be a recommendation rather than a requirement.
+
+Scope for the time being was limited to replacing the outdated Firex smoke detector.
 
 ## Approach
 
@@ -31,7 +33,7 @@ Retrofit options that did not look promising:
 
 Retrofit options that might work:
 * A company sells [a replacement hardwired smoke detector kit labeled as compatible with Firex 120-538B](https://www.electricbargainstores.com/product-p/firex-repl-kit.htm) ($27). Looks suitable, but this was an unknown seller that could take an unknown amount of time to deliver the product.
-* That kit includes an adapter you can also buy on its own: [Kidde KA-F adapter](https://www.amazon.com/Kidde-KA-F-Convert-Adapter-Installation/dp/B00K2C39I6) ($26 for 6, $4.30 each). It has reviews that say it's compatible with Firex 120-538B if you "clip the center plastic piece off to make the adapter fit snugly".
+* That kit includes an adapter you can buy on its own: [Kidde KA-F adapter](https://www.amazon.com/Kidde-KA-F-Convert-Adapter-Installation/dp/B00K2C39I6) ($26 for 6, $4.30 each). It has reviews that say it's compatible with Firex 120-538B if you "clip the center plastic piece off to make the adapter fit snugly".
 
 Decided to replace the Firex detector with one of the new battery-powered smoke detectors that we already had. After removing the old mounting plate, a First Alert model with a replaceable battery was too small to cover the hole properly, but a different model with a ten-year battery was wider and fit over the hole nicely. Tested it after installation to make sure it worked.
 
