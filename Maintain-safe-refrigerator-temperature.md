@@ -22,7 +22,7 @@ Get a fridge thermometer and put it in the fridge. Glance at it regularly to che
 
 ## Outcome
 
-If my current fridge goes bad, I expect to figure that out more quickly because of this thermometer.
+If my current fridge stops working properly, I expect to figure that out more quickly because of this thermometer.
 
 ## Next steps
 
