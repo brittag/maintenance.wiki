@@ -12,7 +12,7 @@ Occasionally refrigerators stop cooling correctly and need repair or replacement
 
 ## Problem
 
-I ran into this problem when milk kept going bad faster than expected. The fridge was still cool, so it took us a while to realize that it was not keeping a low enough temperature. The difference between food-safe temperature and not-quite-food-safe temperature was a bit subtle to observe without a thermometer.
+I ran into this problem several years ago when milk kept going bad faster than expected. The fridge was still cool, so it took us a while to realize that it was not keeping a low enough temperature. The difference between food-safe temperature and not-quite-food-safe temperature was a bit subtle to observe without a thermometer.
 
 ## Approach
 
