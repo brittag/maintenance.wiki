@@ -8,7 +8,7 @@
 
 ## Background
 
-When you move into a home, add a bed to a room, or visit family members who may not have checked their home recently:
+When you move into a home, convert a room into a sleeping room (such as adding a guest bed), or visit family members who may not have checked their home recently:
 * Check whether there are smoke alarms in necessary places ([some guidelines](https://nspire.us-hc.com/1/en/topic/smoke-alarms-detectors); state law should give specific requirements)
 * Take each smoke alarm off the ceiling or wall:
   * Check date of manufacture. [Older than 10 years? Replace.](https://www.usfa.fema.gov/downloads/pdf/publications/infographic_2016_fpw_custom.pdf) Newer than 10 years? Fill out the little date label on the side of the smoke detector to make it easier to check next time, and add a calendar reminder in your phone for the replacement date.
