@@ -26,7 +26,6 @@ Pest control
 
 Plumbing
 * [[Clear slow bathroom sink drain]]
-* [[Fit hair catcher to square shower drain]]
 * [[Label water shutoff valves]]
 * [[Prevent toilet fill tube from popping off]]
 
@@ -35,7 +34,6 @@ Wifi
 
 Window treatments
 * [[Install track curtains]]
-* [[Patch broken cord in blinds]]
 
 Tech
 * [[Erase HP laptop that can't boot]]
