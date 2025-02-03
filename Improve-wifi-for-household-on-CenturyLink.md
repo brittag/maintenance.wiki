@@ -31,10 +31,10 @@ It worked, more or less. Connection speeds mostly improved throughout the home, 
 
 1. Bought an [Eero 6 2-pack](https://www.bestbuy.com/site/eero-6-ax1800-dual-band-mesh-wi-fi-6-router-white/6433416.p?skuId=6433416) ($115).
 1. Tried to get the PPPoE password out of the modem configuration, but that didn't work, because the password hash was salted. Used CenturyLink help chat to request PPPoE username and password (surprisingly fast and easy).
-1. Connected Calix ONT to Eero gateway via Ethernet cable (needs to be in LAN port 4 on ONT).
+1. Connected Calix ONT to Eero gateway via Ethernet cable (needed to be in LAN port 4 on ONT).
 1. Configured Eero gateway to use PPPoE username and password, VLAN 201.
-1. Set up second Eero in another location in the house.
+1. Set up second Eero in another location.
 
 ## Final outcome
 
-Connection speeds are good throughout the home!
+Connection speeds are finally good throughout the house!
